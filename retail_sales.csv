@@ -1,0 +1,61 @@
+Date,Product,Category,Price,Quantity sold,Total sales
+01-01-2026,Shoes,Footwear,2499,5,12495
+03-01-2026,T-Shirt,Clothing,799,8,6392
+04-01-2026,Water Bottle,Accessories,399,2,798
+04-01-2026,Jeans,Clothing,1499,1,1499
+06-01-2026,Backpack,Accessories,1299,5,6495
+06-01-2026,Keyboard,Electronics,1200,2,2400
+07-01-2026,Shoes,Footwear,2499,2,4998
+09-01-2026,Jeans,Clothing,1499,5,7495
+11-01-2026,Smartphone,Electronics,22000,7,154000
+13-01-2026,Smartphone,Electronics,22000,4,88000
+14-01-2026,Keyboard,Electronics,1200,3,3600
+19-01-2026,Mixer Grinder,Home & Kitchen,3200,8,25600
+20-01-2026,Desk Lamp,Home & Kitchen,950,2,1900
+20-01-2026,Mouse,Electronics,650,4,2600
+21-01-2026,Notebook,Stationery,80,4,320
+21-01-2026,Water Bottle,Accessories,399,6,2394
+27-01-2026,T-Shirt,Clothing,799,6,4794
+28-01-2026,Keyboard,Electronics,1200,6,7200
+29-01-2026,Keyboard,Electronics,1200,7,8400
+30-01-2026,Smartphone,Electronics,22000,4,88000
+30-01-2026,T-Shirt,Clothing,799,1,799
+31-01-2026,Keyboard,Electronics,1200,1,1200
+01-02-2026,Notebook,Stationery,80,5,400
+01-02-2026,Mouse,Electronics,650,3,1950
+04-02-2026,Shoes,Footwear,2499,7,17493
+05-02-2026,Jeans,Clothing,1499,6,8994
+07-02-2026,T-Shirt,Clothing,799,2,1598
+07-02-2026,Water Bottle,Accessories,399,4,1596
+09-02-2026,Smartphone,Electronics,22000,6,132000
+10-02-2026,Desk Lamp,Home & Kitchen,950,1,950
+13-02-2026,Headphones,Electronics,1800,4,7200
+14-02-2026,Smartphone,Electronics,22000,6,132000
+16-02-2026,Jeans,Clothing,1499,7,10493
+18-02-2026,Smartphone,Electronics,22000,2,44000
+19-02-2026,Jeans,Clothing,1499,2,2998
+20-02-2026,Water Bottle,Accessories,399,8,3192
+28-02-2026,Jeans,Clothing,1499,3,4497
+28-02-2026,Jeans,Clothing,1499,5,7495
+06-03-2026,Pen Pack,Stationery,120,3,360
+06-03-2026,Laptop,Electronics,55000,5,275000
+07-03-2026,Keyboard,Electronics,1200,3,3600
+09-03-2026,Jeans,Clothing,1499,8,11992
+10-03-2026,Notebook,Stationery,80,8,640
+10-03-2026,Water Bottle,Accessories,399,3,1197
+11-03-2026,T-Shirt,Clothing,799,3,2397
+13-03-2026,Sandals,Footwear,899,1,899
+15-03-2026,Backpack,Accessories,1299,6,7794
+16-03-2026,Notebook,Stationery,80,5,400
+17-03-2026,Water Bottle,Accessories,399,2,798
+18-03-2026,Pen Pack,Stationery,120,1,120
+19-03-2026,Mixer Grinder,Home & Kitchen,3200,2,6400
+22-03-2026,Sandals,Footwear,899,5,4495
+22-03-2026,Mixer Grinder,Home & Kitchen,3200,2,6400
+24-03-2026,Mixer Grinder,Home & Kitchen,3200,5,16000
+29-03-2026,Mixer Grinder,Home & Kitchen,3200,4,12800
+29-03-2026,Mouse,Electronics,650,1,650
+29-03-2026,Water Bottle,Accessories,399,3,1197
+29-03-2026,Notebook,Stationery,80,2,160
+31-03-2026,Water Bottle,Accessories,399,5,1995
+31-03-2026,Pen Pack,Stationery,120,3,360
