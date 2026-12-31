@@ -1,61 +1,121 @@
-Date,Product,Category,Price,Quantity sold,Total sales
-01-01-2026,Shoes,Footwear,2499,5,12495
-03-01-2026,T-Shirt,Clothing,799,8,6392
-04-01-2026,Water Bottle,Accessories,399,2,798
-04-01-2026,Jeans,Clothing,1499,1,1499
-06-01-2026,Backpack,Accessories,1299,5,6495
-06-01-2026,Keyboard,Electronics,1200,2,2400
-07-01-2026,Shoes,Footwear,2499,2,4998
-09-01-2026,Jeans,Clothing,1499,5,7495
-11-01-2026,Smartphone,Electronics,22000,7,154000
-13-01-2026,Smartphone,Electronics,22000,4,88000
-14-01-2026,Keyboard,Electronics,1200,3,3600
-19-01-2026,Mixer Grinder,Home & Kitchen,3200,8,25600
-20-01-2026,Desk Lamp,Home & Kitchen,950,2,1900
-20-01-2026,Mouse,Electronics,650,4,2600
-21-01-2026,Notebook,Stationery,80,4,320
-21-01-2026,Water Bottle,Accessories,399,6,2394
-27-01-2026,T-Shirt,Clothing,799,6,4794
-28-01-2026,Keyboard,Electronics,1200,6,7200
-29-01-2026,Keyboard,Electronics,1200,7,8400
-30-01-2026,Smartphone,Electronics,22000,4,88000
-30-01-2026,T-Shirt,Clothing,799,1,799
-31-01-2026,Keyboard,Electronics,1200,1,1200
-01-02-2026,Notebook,Stationery,80,5,400
-01-02-2026,Mouse,Electronics,650,3,1950
-04-02-2026,Shoes,Footwear,2499,7,17493
-05-02-2026,Jeans,Clothing,1499,6,8994
-07-02-2026,T-Shirt,Clothing,799,2,1598
-07-02-2026,Water Bottle,Accessories,399,4,1596
-09-02-2026,Smartphone,Electronics,22000,6,132000
-10-02-2026,Desk Lamp,Home & Kitchen,950,1,950
-13-02-2026,Headphones,Electronics,1800,4,7200
-14-02-2026,Smartphone,Electronics,22000,6,132000
-16-02-2026,Jeans,Clothing,1499,7,10493
-18-02-2026,Smartphone,Electronics,22000,2,44000
-19-02-2026,Jeans,Clothing,1499,2,2998
-20-02-2026,Water Bottle,Accessories,399,8,3192
-28-02-2026,Jeans,Clothing,1499,3,4497
-28-02-2026,Jeans,Clothing,1499,5,7495
-06-03-2026,Pen Pack,Stationery,120,3,360
-06-03-2026,Laptop,Electronics,55000,5,275000
-07-03-2026,Keyboard,Electronics,1200,3,3600
-09-03-2026,Jeans,Clothing,1499,8,11992
-10-03-2026,Notebook,Stationery,80,8,640
-10-03-2026,Water Bottle,Accessories,399,3,1197
-11-03-2026,T-Shirt,Clothing,799,3,2397
-13-03-2026,Sandals,Footwear,899,1,899
-15-03-2026,Backpack,Accessories,1299,6,7794
-16-03-2026,Notebook,Stationery,80,5,400
-17-03-2026,Water Bottle,Accessories,399,2,798
-18-03-2026,Pen Pack,Stationery,120,1,120
-19-03-2026,Mixer Grinder,Home & Kitchen,3200,2,6400
-22-03-2026,Sandals,Footwear,899,5,4495
-22-03-2026,Mixer Grinder,Home & Kitchen,3200,2,6400
-24-03-2026,Mixer Grinder,Home & Kitchen,3200,5,16000
-29-03-2026,Mixer Grinder,Home & Kitchen,3200,4,12800
-29-03-2026,Mouse,Electronics,650,1,650
-29-03-2026,Water Bottle,Accessories,399,3,1197
-29-03-2026,Notebook,Stationery,80,2,160
-31-03-2026,Water Bottle,Accessories,399,5,1995
-31-03-2026,Pen Pack,Stationery,120,3,360
+Date,Product,Category,Price,Quantity Sold,Total Sales,Region,Profit
+2025-01-01,Laptop,Electronics,54327,7,380289,North,85930
+2025-01-04,Desk,Furniture,8728,5,43640,Central,9137
+2025-01-07,Desk,Furniture,8793,7,61551,East,9636
+2025-01-10,Headphones,Accessories,1953,7,13671,West,3005
+2025-01-13,Chair,Furniture,6145,4,24580,Central,4283
+2025-01-16,Laptop,Electronics,58603,3,175809,West,36722
+2025-01-19,Desk,Furniture,10394,3,31182,West,7228
+2025-01-22,Bottle,Lifestyle,422,3,1266,East,110
+2025-01-25,Chair,Furniture,6737,2,13474,South,2783
+2025-01-28,Backpack,Lifestyle,1544,8,12352,South,1974
+2025-01-31,Bottle,Lifestyle,416,2,832,South,133
+2025-02-03,Mobile,Electronics,22747,8,181976,East,40317
+2025-02-06,Desk,Furniture,9143,6,54858,East,12150
+2025-02-09,Bottle,Lifestyle,439,8,3512,South,688
+2025-02-12,Desk,Furniture,8929,2,17858,West,1450
+2025-02-15,Bottle,Lifestyle,464,4,1856,West,394
+2025-02-18,Chair,Furniture,6589,4,26356,South,2734
+2025-02-22,Laptop,Electronics,56852,6,341112,East,60066
+2025-02-25,Laptop,Electronics,56481,7,395367,North,68836
+2025-02-28,Chair,Furniture,6245,5,31225,North,4816
+2025-03-03,Backpack,Lifestyle,1570,2,3140,North,706
+2025-03-06,Mobile,Electronics,20056,7,140392,South,18238
+2025-03-09,Keyboard,Accessories,1213,6,7278,Central,1552
+2025-03-12,Desk,Furniture,9322,4,37288,Central,4041
+2025-03-15,Headphones,Accessories,1652,1,1652,West,335
+2025-03-18,Keyboard,Accessories,1118,8,8944,East,947
+2025-03-21,Keyboard,Accessories,1187,6,7122,South,1031
+2025-03-24,Headphones,Accessories,1846,5,9230,South,875
+2025-03-27,Headphones,Accessories,1966,1,1966,East,460
+2025-03-30,Desk,Furniture,9055,7,63385,Central,13462
+2025-04-02,Headphones,Accessories,1781,6,10686,North,1349
+2025-04-05,Laptop,Electronics,59428,2,118856,East,13597
+2025-04-08,Desk,Furniture,9650,3,28950,East,3185
+2025-04-11,Bottle,Lifestyle,473,4,1892,West,290
+2025-04-15,Headphones,Accessories,1830,6,10980,West,2091
+2025-04-18,Laptop,Electronics,54073,7,378511,North,62067
+2025-04-21,Mobile,Electronics,20435,3,61305,North,5982
+2025-04-24,Chair,Furniture,6071,3,18213,Central,3256
+2025-04-27,Keyboard,Accessories,1221,3,3663,North,307
+2025-04-30,Backpack,Lifestyle,1594,4,6376,West,599
+2025-05-03,Headphones,Accessories,1796,4,7184,North,1720
+2025-05-06,Chair,Furniture,6465,7,45255,South,6171
+2025-05-09,Chair,Furniture,6420,5,32100,South,2685
+2025-05-12,Bottle,Lifestyle,485,5,2425,North,422
+2025-05-15,Headphones,Accessories,1862,1,1862,South,237
+2025-05-18,Desk,Furniture,9931,8,79448,West,7811
+2025-05-21,Chair,Furniture,6149,8,49192,North,4248
+2025-05-24,Chair,Furniture,6332,3,18996,Central,4129
+2025-05-27,Backpack,Lifestyle,1744,3,5232,West,677
+2025-05-30,Chair,Furniture,6182,8,49456,Central,5340
+2025-06-02,Chair,Furniture,6415,1,6415,North,1595
+2025-06-06,Backpack,Lifestyle,1679,7,11753,Central,2725
+2025-06-09,Laptop,Electronics,52975,5,264875,South,55952
+2025-06-12,Desk,Furniture,9259,8,74072,North,15329
+2025-06-15,Keyboard,Accessories,1304,3,3912,North,473
+2025-06-18,Laptop,Electronics,58642,8,469136,North,51828
+2025-06-21,Headphones,Accessories,1934,5,9670,South,1096
+2025-06-24,Headphones,Accessories,1899,3,5697,Central,940
+2025-06-27,Keyboard,Accessories,1083,2,2166,South,257
+2025-06-30,Mobile,Electronics,22781,8,182248,North,30267
+2025-07-03,Backpack,Lifestyle,1625,6,9750,Central,1111
+2025-07-06,Bottle,Lifestyle,469,1,469,West,47
+2025-07-09,Keyboard,Accessories,1302,1,1302,Central,192
+2025-07-12,Headphones,Accessories,1795,5,8975,West,2176
+2025-07-15,Chair,Furniture,7052,3,21156,East,1781
+2025-07-18,Chair,Furniture,6674,7,46718,North,4852
+2025-07-21,Desk,Furniture,10385,4,41540,North,7532
+2025-07-24,Backpack,Lifestyle,1697,4,6788,East,1448
+2025-07-28,Bottle,Lifestyle,414,1,414,South,91
+2025-07-31,Bottle,Lifestyle,425,3,1275,East,233
+2025-08-03,Backpack,Lifestyle,1632,7,11424,North,1715
+2025-08-06,Headphones,Accessories,1773,1,1773,West,403
+2025-08-09,Headphones,Accessories,1709,4,6836,Central,821
+2025-08-12,Desk,Furniture,10101,8,80808,North,7378
+2025-08-15,Keyboard,Accessories,1115,5,5575,South,1227
+2025-08-18,Headphones,Accessories,1671,8,13368,Central,1445
+2025-08-21,Mobile,Electronics,20475,3,61425,East,6119
+2025-08-24,Laptop,Electronics,50109,2,100218,North,8926
+2025-08-27,Keyboard,Accessories,1243,5,6215,Central,913
+2025-08-30,Headphones,Accessories,1801,6,10806,Central,2428
+2025-09-02,Chair,Furniture,6085,1,6085,South,731
+2025-09-05,Mobile,Electronics,22313,8,178504,East,15774
+2025-09-08,Laptop,Electronics,55261,3,165783,North,16128
+2025-09-11,Bottle,Lifestyle,409,4,1636,Central,158
+2025-09-14,Bottle,Lifestyle,486,7,3402,South,838
+2025-09-18,Bottle,Lifestyle,475,6,2850,West,605
+2025-09-21,Desk,Furniture,9568,2,19136,Central,3203
+2025-09-24,Bottle,Lifestyle,446,7,3122,South,589
+2025-09-27,Mobile,Electronics,20414,3,61242,North,9874
+2025-09-30,Keyboard,Accessories,1135,3,3405,South,484
+2025-10-03,Desk,Furniture,9270,3,27810,South,5466
+2025-10-06,Headphones,Accessories,1961,6,11766,Central,1903
+2025-10-09,Bottle,Lifestyle,453,3,1359,East,304
+2025-10-12,Desk,Furniture,10078,5,50390,East,9452
+2025-10-15,Laptop,Electronics,57583,3,172749,East,19764
+2025-10-18,Desk,Furniture,10185,8,81480,North,15028
+2025-10-21,Desk,Furniture,9928,1,9928,East,936
+2025-10-24,Backpack,Lifestyle,1483,8,11864,Central,2564
+2025-10-27,Keyboard,Accessories,1267,5,6335,Central,1363
+2025-10-30,Backpack,Lifestyle,1521,6,9126,East,877
+2025-11-02,Chair,Furniture,6072,5,30360,North,5344
+2025-11-05,Chair,Furniture,6455,6,38730,East,8128
+2025-11-09,Backpack,Lifestyle,1597,7,11179,North,2033
+2025-11-12,Backpack,Lifestyle,1478,7,10346,North,981
+2025-11-15,Keyboard,Accessories,1180,6,7080,South,1498
+2025-11-18,Desk,Furniture,9183,6,55098,Central,11550
+2025-11-21,Desk,Furniture,9241,3,27723,South,3699
+2025-11-24,Mobile,Electronics,20450,1,20450,Central,3158
+2025-11-27,Desk,Furniture,9936,4,39744,Central,6915
+2025-11-30,Backpack,Lifestyle,1689,5,8445,East,1215
+2025-12-03,Desk,Furniture,9913,8,79304,East,19168
+2025-12-06,Laptop,Electronics,58855,8,470840,West,47426
+2025-12-09,Keyboard,Accessories,1244,5,6220,North,510
+2025-12-12,Keyboard,Accessories,1278,4,5112,South,807
+2025-12-15,Headphones,Accessories,1728,4,6912,West,1632
+2025-12-18,Bottle,Lifestyle,414,4,1656,Central,379
+2025-12-21,Desk,Furniture,10140,3,30420,West,2983
+2025-12-24,Backpack,Lifestyle,1653,2,3306,West,315
+2025-12-27,Desk,Furniture,8605,8,68840,East,8325
+2025-12-31,Mobile,Electronics,23217,7,162519,North,38160
